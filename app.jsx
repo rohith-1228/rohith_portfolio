@@ -561,7 +561,6 @@ function Contact() {
       <footer>
         © {new Date().getFullYear()} Veeravilli Rohith{" "}
         <i>Designed with purpose. Built with curiosity.</i>
-        <Social />
         <a href="#top">Back to top ↑</a>
       </footer>
     </>
